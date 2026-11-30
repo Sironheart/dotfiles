@@ -1,3 +1,11 @@
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  packageRules: [
+    {
+      matchFileNames: ["home/dot_local/share/pi-extensions/package.json"],
+      groupName: "pi extensions",
+      schedule: ["* 0-3 * * 1"],
+      separateMajorMinor: false,
+    },
+  ],
 }
