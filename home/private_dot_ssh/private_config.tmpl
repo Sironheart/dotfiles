@@ -1,7 +1,3 @@
-{{ if stat (joinPath .chezmoi.homeDir ".orbstack") -}}
-Include ~/.orbstack/ssh/config
-{{- end }}
-
 Host *
 	IdentityAgent {{ .ssh.agent_path | quote }}
 	ServerAliveInterval 3600
