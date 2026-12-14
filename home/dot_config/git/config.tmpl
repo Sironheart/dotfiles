@@ -41,3 +41,10 @@
 
 [includeIf "gitdir:~/projects/gitlab.netrtl.com/"]
 	path = ~/projects/gitlab.netrtl.com/.gitconfig
+
+[includeIf "gitdir:~/projects/github.com/medea-dev/"]
+	path = ~/projects/github.com/medea-dev/.gitconfig
+[includeIf "hasconfig:remote.*.url:git@github.com:medea-dev/**"]
+	path = ~/projects/github.com/medea-dev/.gitconfig
+[includeIf "hasconfig:remote.*.url:https://github.com/medea-dev/**"]
+	path = ~/projects/github.com/medea-dev/.gitconfig
